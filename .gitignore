@@ -1,0 +1,7 @@
+# never commit project data, audio or labels (course data-use rule)
+*.csv
+*.mp3
+*.wav
+*.npz
+__pycache__/
+.venv/

@@ -1,0 +1,29 @@
+{
+  "encoder": "xlm-roberta-base",
+  "pooling": "cls",
+  "max_len": 256,
+  "classes": [
+    "neutral",
+    "happy",
+    "sad",
+    "anger",
+    "fear",
+    "surprise",
+    "disgust",
+    "contempt",
+    "sarcastic",
+    "excited",
+    "sympathetic",
+    "hopeful"
+  ],
+  "input_dim": 768,
+  "hidden": 256,
+  "dropout": 0.3,
+  "bin_minutes": 5,
+  "collapse_loops": true,
+  "trained_on": "human labels, 539 clips, 3 episodes",
+  "held_out_episode": "0105_23_-_Serving_the_People_in_Style_The_Hazim_Bangwar_Story_ARY_Podcast",
+  "training": "weighted CE",
+  "cv_macro_f1": 0.06634192820601194,
+  "cv_uar": 0.06464497162423137
+}
